@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\Nguyễn Duynh Nhật Doanh_NET1712_A03.props" />
+</Project>

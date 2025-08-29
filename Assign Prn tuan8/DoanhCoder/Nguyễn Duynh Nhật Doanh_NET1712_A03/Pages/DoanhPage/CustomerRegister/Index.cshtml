@@ -1,0 +1,91 @@
+﻿@page
+@model Nguyễn_Duynh_Nhật_Doanh_NET1712_A03.Pages.DoanhPage.CustomerRegister.IndexModel
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Register</h1>
+
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Customer.CustomerFullName" class="control-label"></label>
+                <input asp-for="Customer.CustomerFullName" class="form-control" />
+                <span asp-validation-for="Customer.CustomerFullName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Customer.Telephone" class="control-label"></label>
+                <input asp-for="Customer.Telephone" class="form-control" />
+                <span asp-validation-for="Customer.Telephone" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Customer.EmailAddress" class="control-label"></label>
+                <input asp-for="Customer.EmailAddress" class="form-control" id="email"/>
+               @*  <span asp-validation-for="Customer.EmailAddress" class="text-danger"></span> *@
+            </div>
+            <div class="form-group">
+                <label asp-for="Customer.CustomerBirthday" class="control-label">BirthOfDate(YYYY-MM-dd)</label>
+                <input asp-for="Customer.CustomerBirthday" class="form-control" />
+                <span asp-validation-for="Customer.CustomerBirthday" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Customer.Password" class="control-label"></label>
+                <input asp-for="Customer.Password" class="form-control" />
+                <span asp-validation-for="Customer.Password" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" id="registerButton" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a href="/DoanhPage/CustomerOrder/">Quay lai trang dat phong</a>
+</div>
+
+<!-- Đoạn mã JavaScript -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/5.0.12/signalr.min.js"></script>
+<script>
+    // Khởi tạo kết nối với server SignalR
+    const connection = new signalR.HubConnectionBuilder()
+        .withUrl("/registrationHub") // URL của hub
+        .build();
+
+    // Bắt đầu kết nối
+    connection.start().then(function () {
+        console.log("Connected to SignalR hub");
+    }).catch(function (err) {
+        console.error(err.toString());
+    });
+
+    // Xử lý sự kiện click của nút đăng ký
+    document.getElementById("registerButton").addEventListener("click", function () {
+        var email = document.getElementById("email").value;
+        // Gửi thông tin email đến server để kiểm tra tính hợp lệ
+        connection.invoke("ValidateRegistration", email).catch(function (err) {
+            console.error(err.toString());
+        });
+    });
+
+    // Nhận thông báo từ server khi có kết quả kiểm tra tính hợp lệ
+    connection.on("ValidationResult", function (isValid) {
+        if (isValid) {
+            console.log("Thông tin đăng ký hợp lệ");
+            // Thực hiện các hành động khác tại đây nếu thông tin hợp lệ
+        } else {
+            console.log("Thông tin đăng ký không hợp lệ");
+            // Thực hiện các hành động khác tại đây nếu thông tin không hợp lệ
+        }
+    });
+</script>
+
+
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

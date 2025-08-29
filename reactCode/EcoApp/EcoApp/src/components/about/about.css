@@ -1,0 +1,22 @@
+.card_container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin:10px;
+
+    /* border: 2px black solid; */
+    margin: 0% 10% 0% 10%;
+    background-color: white;
+    padding: 5% 5% 5% 5%;
+}
+.test{
+    margin-bottom: 20px;
+}
+
+.price{
+    color: red;
+    font: 1em sans-serif;
+}
+.money{
+    font: 0.8em sans-serif;
+}

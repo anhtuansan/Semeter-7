@@ -1,0 +1,61 @@
+﻿@page
+@model Nguyễn_Duynh_Nhật_Doanh_NET1712_A03.Pages.DoanhPage.CustomerOrder.IndexModel
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Order</h1>
+
+<a href="/DoanhPage/CustomerHistory">View History</a>
+<br/>
+
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.RoomInformation[0].RoomNumber)
+            </th>
+           
+            <th>
+                @Html.DisplayNameFor(model => model.RoomInformation[0].RoomMaxCapacity)
+            </th>
+           
+            <th>
+                @Html.DisplayNameFor(model => model.RoomInformation[0].RoomPricePerDay)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.RoomInformation[0].RoomType.RoomTypeName)
+            </th>
+         
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.RoomInformation) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.RoomNumber)
+            </td>
+           
+            <td>
+                @Html.DisplayFor(modelItem => item.RoomMaxCapacity)
+            </td>
+           
+            <td>
+                @Html.DisplayFor(modelItem => item.RoomPricePerDay)
+            </td>
+
+                <td>
+                    @Html.DisplayFor(modelItem => item.RoomType.RoomTypeName)
+                </td>
+          
+            <td>
+                <a asp-page="./Order" asp-route-id="@item.RoomId">Order</a> |
+                <a asp-page="./Order" asp-route-id="@item.RoomId">Details</a> |
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

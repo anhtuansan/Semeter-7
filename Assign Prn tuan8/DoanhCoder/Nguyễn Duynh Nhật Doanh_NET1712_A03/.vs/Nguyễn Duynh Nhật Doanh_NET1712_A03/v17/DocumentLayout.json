@@ -1,0 +1,1611 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\models\\fuminihotelmanagementcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:models\\fuminihotelmanagementcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\customerorder\\order.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\customerorder\\order.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagebooking\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagebooking\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagebooking\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagebooking\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\customerhistory\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\customerhistory\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\customerhistory\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\customerhistory\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\customerorder\\order.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\customerorder\\order.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagebooking\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagebooking\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagebooking\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagebooking\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\models\\bookingdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:models\\bookingdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\wwwroot\\images\\google.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:wwwroot\\images\\google.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\wwwroot\\images\\bulit-icon.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:wwwroot\\images\\bulit-icon.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\wwwroot\\images\\1.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:wwwroot\\images\\1.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\customerregister\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\customerregister\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\customerregister\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\customerregister\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\customerorder\\completed.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\customerorder\\completed.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\customerorder\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\customerorder\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\customerorder\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\customerorder\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\hubs\\registerhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:hubs\\registerhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\customerpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\customerpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\customerhistory\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\customerhistory\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\customerhistory\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\customerhistory\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagebooking\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagebooking\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\models\\roominformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:models\\roominformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\dto\\historydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:dto\\historydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagerevenue\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagerevenue\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagebooking\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagebooking\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\dto\\bookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:dto\\bookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\dto\\roomdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:dto\\roomdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\customerhistory\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\customerhistory\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\customerhistory\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\customerhistory\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\customerhistory\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\customerhistory\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\customerhistory\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\customerhistory\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\customerhistory\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\customerhistory\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\customerhistory\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\customerhistory\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanageroom\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanageroom\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanageroom\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanageroom\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanageroom\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanageroom\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanageroom\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanageroom\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanageroom\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanageroom\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagecustomer\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagecustomer\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagecustomer\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagecustomer\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagecustomer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagecustomer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagecustomer\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagecustomer\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagecustomer\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagecustomer\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanageroom\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanageroom\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanageroom\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanageroom\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagecustomer\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagecustomer\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagerevenue\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagerevenue\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\models\\bookingreservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:models\\bookingreservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\models\\roomtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:models\\roomtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagebooking\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagebooking\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagebooking\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagebooking\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagebooking\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagebooking\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagebooking\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagebooking\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanageroom\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanageroom\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanageroom\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanageroom\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanageroom\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanageroom\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagecustomer\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagecustomer\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagecustomer\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagecustomer\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagecustomer\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagecustomer\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|d:\\doanhcoder\\nguy\u1EC5n duynh nh\u1EADt doanh_net1712_a03\\pages\\doanhpage\\adminmanagecustomer\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45D71E60-E07A-4500-B03F-0D9E63413747}|Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj|solutionrelative:pages\\doanhpage\\adminmanagecustomer\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 90,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:145:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:146:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:147:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{873151d0-cf2e-48cc-b4bf-ad0394f6a3c3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1377497384:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:15:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:17:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:10:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:8:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:17:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{588470cc-84f8-4a57-9ac4-86bca0625ff4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1928210406:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:350743133:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:27:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:23:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:29:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:19:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:33:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:38:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:40:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:41:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:42:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:43:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:44:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\Login.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\Login.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\Login.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\Login.cshtml",
+              "ViewState": "AQIAADAAAAAAAAAAAAAAADkAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T12:22:58.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\Login.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\Login.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\Login.cshtml.cs",
+              "ViewState": "AQIAACwAAAAAAAAAAAAswDwAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T12:39:21.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageBooking\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageBooking\\Edit.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageBooking\\Edit.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageBooking\\Edit.cshtml",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T17:04:02.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageBooking\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageBooking\\Edit.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageBooking\\Edit.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageBooking\\Edit.cshtml.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAAgwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T17:04:02.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAQwBoAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T07:35:27.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FuminiHotelManagementContext.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Models\\FuminiHotelManagementContext.cs",
+              "RelativeDocumentMoniker": "Models\\FuminiHotelManagementContext.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Models\\FuminiHotelManagementContext.cs",
+              "RelativeToolTip": "Models\\FuminiHotelManagementContext.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAswBUAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T07:12:33.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-03-05T07:24:20.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Order.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerOrder\\Order.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\CustomerOrder\\Order.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerOrder\\Order.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\CustomerOrder\\Order.cshtml.cs",
+              "ViewState": "AQIAACAAAAAAAAAAAAAgwDAAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-06T01:08:03.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerHistory\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\CustomerHistory\\Create.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerHistory\\Create.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\CustomerHistory\\Create.cshtml.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAYwB4AAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-06T04:42:06.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerHistory\\Create.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\CustomerHistory\\Create.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerHistory\\Create.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\CustomerHistory\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-06T04:42:06.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Order.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerOrder\\Order.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\CustomerOrder\\Order.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerOrder\\Order.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\CustomerOrder\\Order.cshtml",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAADUAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T19:03:50.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageBooking\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageBooking\\Create.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageBooking\\Create.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageBooking\\Create.cshtml.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAQwCEAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T17:04:02.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageBooking\\Create.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageBooking\\Create.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageBooking\\Create.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageBooking\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T17:04:01.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BookingDetail.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Models\\BookingDetail.cs",
+              "RelativeDocumentMoniker": "Models\\BookingDetail.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Models\\BookingDetail.cs",
+              "RelativeToolTip": "Models\\BookingDetail.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAsAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T16:57:13.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "google.png - PNG [100x100, 32 bit, PNG]",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\wwwroot\\images\\google.png",
+              "RelativeDocumentMoniker": "wwwroot\\images\\google.png",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\wwwroot\\images\\google.png - PNG [100x100, 32 bit, PNG]",
+              "RelativeToolTip": "wwwroot\\images\\google.png - PNG [100x100, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2024-03-06T14:47:00.378Z",
+              "EditorCaption": " - PNG [100x100, 32 bit, PNG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerRegister\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\CustomerRegister\\Index.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerRegister\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\CustomerRegister\\Index.cshtml.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAYwCcAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T18:43:46.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerRegister\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\CustomerRegister\\Index.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerRegister\\Index.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\CustomerRegister\\Index.cshtml",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAcwBoAAABYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T18:43:08.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "1.png - PNG [2134x1693, 32 bit, PNG]",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\wwwroot\\images\\1.png",
+              "RelativeDocumentMoniker": "wwwroot\\images\\1.png",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\wwwroot\\images\\1.png - PNG [2134x1693, 32 bit, PNG]",
+              "RelativeToolTip": "wwwroot\\images\\1.png - PNG [2134x1693, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2024-03-06T14:45:49.203Z",
+              "EditorCaption": " - PNG [2134x1693, 32 bit, PNG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "bulit-icon.png - PNG [61x23, 32 bit, PNG]",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\wwwroot\\images\\bulit-icon.png",
+              "RelativeDocumentMoniker": "wwwroot\\images\\bulit-icon.png",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\wwwroot\\images\\bulit-icon.png - PNG [61x23, 32 bit, PNG]",
+              "RelativeToolTip": "wwwroot\\images\\bulit-icon.png - PNG [61x23, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2024-03-06T14:46:27.266Z",
+              "EditorCaption": " - PNG [61x23, 32 bit, PNG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerOrder\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\CustomerOrder\\Index.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerOrder\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\CustomerOrder\\Index.cshtml.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAuwBoAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T18:59:30.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Completed.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerOrder\\Completed.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\CustomerOrder\\Completed.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerOrder\\Completed.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\CustomerOrder\\Completed.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-06T03:40:48.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerOrder\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\CustomerOrder\\Index.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerOrder\\Index.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\CustomerOrder\\Index.cshtml",
+              "ViewState": "AQIAACcAAAAAAAAAAAAAAAkAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T18:59:18.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RegisterHub.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Hubs\\RegisterHub.cs",
+              "RelativeDocumentMoniker": "Hubs\\RegisterHub.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Hubs\\RegisterHub.cs",
+              "RelativeToolTip": "Hubs\\RegisterHub.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAYwCIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-06T07:56:03.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Models\\Customer.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Models\\Customer.cs",
+              "RelativeToolTip": "Models\\Customer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAUAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T07:14:38.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CustomerPage.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerPage.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\CustomerPage.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerPage.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\CustomerPage.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T12:43:06.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABUAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T12:45:17.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Index.cshtml.cs",
+              "ViewState": "AQIAADUAAAAAAAAAAAAMwD8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T09:40:21.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADkAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T09:40:18.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AdminPage.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminPage.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminPage.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminPage.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminPage.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T12:26:31.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerHistory\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\CustomerHistory\\Index.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerHistory\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\CustomerHistory\\Index.cshtml.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAcwCMAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-06T04:42:07.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageBooking\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageBooking\\Index.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageBooking\\Index.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageBooking\\Index.cshtml",
+              "ViewState": "AQIAAF4AAAAAAAAAAAAcwGwAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T17:04:02.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RoomInformation.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Models\\RoomInformation.cs",
+              "RelativeDocumentMoniker": "Models\\RoomInformation.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Models\\RoomInformation.cs",
+              "RelativeToolTip": "Models\\RoomInformation.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAIBQwBMAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T07:15:37.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRevenue\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageRevenue\\Index.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRevenue\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageRevenue\\Index.cshtml.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAA7wDAAAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T17:47:43.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageBooking\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageBooking\\Index.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageBooking\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageBooking\\Index.cshtml.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAYwDEAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T17:04:03.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerHistory\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\CustomerHistory\\Index.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerHistory\\Index.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\CustomerHistory\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-06T04:42:07.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "HistoryDTO.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\DTO\\HistoryDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\HistoryDTO.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\DTO\\HistoryDTO.cs",
+              "RelativeToolTip": "DTO\\HistoryDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-06T04:44:49.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "BookingDTO.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\DTO\\BookingDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\BookingDTO.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\DTO\\BookingDTO.cs",
+              "RelativeToolTip": "DTO\\BookingDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T16:51:52.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "RoomDTO.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\DTO\\RoomDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\RoomDTO.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\DTO\\RoomDTO.cs",
+              "RelativeToolTip": "DTO\\RoomDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-06T01:17:32.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerHistory\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\CustomerHistory\\Delete.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerHistory\\Delete.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\CustomerHistory\\Delete.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-06T04:42:07.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerHistory\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\CustomerHistory\\Delete.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerHistory\\Delete.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\CustomerHistory\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-06T04:42:07.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerHistory\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\CustomerHistory\\Details.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerHistory\\Details.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\CustomerHistory\\Details.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-06T04:42:07.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerHistory\\Details.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\CustomerHistory\\Details.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerHistory\\Details.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\CustomerHistory\\Details.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-06T04:42:07.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerHistory\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\CustomerHistory\\Edit.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerHistory\\Edit.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\CustomerHistory\\Edit.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-06T04:42:07.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerHistory\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\CustomerHistory\\Edit.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\CustomerHistory\\Edit.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\CustomerHistory\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-06T04:42:07.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRoom\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageRoom\\Index.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRoom\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageRoom\\Index.cshtml.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAIBJwBcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T16:08:20.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRoom\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageRoom\\Edit.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRoom\\Edit.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageRoom\\Edit.cshtml.cs",
+              "ViewState": "AQIAADEAAAAAAAAAAAAkwD0AAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T16:08:19.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRoom\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageRoom\\Edit.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRoom\\Edit.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageRoom\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAIBJwBYAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T16:08:19.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRoom\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageRoom\\Create.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRoom\\Create.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageRoom\\Create.cshtml.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T16:08:19.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRoom\\Create.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageRoom\\Create.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRoom\\Create.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageRoom\\Create.cshtml",
+              "ViewState": "AQIAAAYAAAAAAAAAAIBJwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T16:08:19.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageCustomer\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageCustomer\\Create.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageCustomer\\Create.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageCustomer\\Create.cshtml.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAxwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T12:24:40.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageCustomer\\Create.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageCustomer\\Create.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageCustomer\\Create.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageCustomer\\Create.cshtml",
+              "ViewState": "AQIAABUAAAAAAAAAAIBJwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T12:24:40.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageCustomer\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageCustomer\\Index.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageCustomer\\Index.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageCustomer\\Index.cshtml",
+              "ViewState": "AQIAABsAAAAAAAAAAIBJwEQAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T12:24:41.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageCustomer\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageCustomer\\Edit.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageCustomer\\Edit.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageCustomer\\Edit.cshtml.cs",
+              "ViewState": "AQIAACYAAAAAAAAAAAAgwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T12:24:40.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageCustomer\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageCustomer\\Edit.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageCustomer\\Edit.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageCustomer\\Edit.cshtml",
+              "ViewState": "AQIAABsAAAAAAAAAAIBJwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T12:24:40.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRoom\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageRoom\\Details.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRoom\\Details.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageRoom\\Details.cshtml.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAYwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T16:08:20.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageCustomer\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageCustomer\\Index.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageCustomer\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageCustomer\\Index.cshtml.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAYwC0AAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T12:24:41.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRoom\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageRoom\\Index.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRoom\\Index.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageRoom\\Index.cshtml",
+              "ViewState": "AQIAABsAAAAAAAAAAIBJwDcAAABIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T16:08:20.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRevenue\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageRevenue\\Index.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRevenue\\Index.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageRevenue\\Index.cshtml",
+              "ViewState": "AQIAAAMAAAAAAAAAAIBJwAcAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T17:47:25.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "BookingReservation.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Models\\BookingReservation.cs",
+              "RelativeDocumentMoniker": "Models\\BookingReservation.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Models\\BookingReservation.cs",
+              "RelativeToolTip": "Models\\BookingReservation.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T07:15:33.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "RoomType.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Models\\RoomType.cs",
+              "RelativeDocumentMoniker": "Models\\RoomType.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Models\\RoomType.cs",
+              "RelativeToolTip": "Models\\RoomType.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAIBQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T07:15:38.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageBooking\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageBooking\\Delete.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageBooking\\Delete.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageBooking\\Delete.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T17:04:02.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageBooking\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageBooking\\Delete.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageBooking\\Delete.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageBooking\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T17:04:02.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageBooking\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageBooking\\Details.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageBooking\\Details.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageBooking\\Details.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T17:04:02.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageBooking\\Details.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageBooking\\Details.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageBooking\\Details.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageBooking\\Details.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T17:04:02.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRoom\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageRoom\\Delete.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRoom\\Delete.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageRoom\\Delete.cshtml.cs",
+              "ViewState": "AQIAADoAAAAAAAAAAAAkwEIAAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T16:08:20.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRoom\\Details.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageRoom\\Details.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRoom\\Details.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageRoom\\Details.cshtml",
+              "ViewState": "AQIAAB4AAAAAAAAAAIBJwDcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T16:08:20.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj",
+              "RelativeDocumentMoniker": "Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj",
+              "RelativeToolTip": "Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-03-05T16:13:37.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRoom\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageRoom\\Delete.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageRoom\\Delete.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageRoom\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T16:08:20.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AQIAAAMAAAAAAAAAAIBJwBgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-03-05T12:45:59.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Pages\\_ViewStart.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "Pages\\_ViewStart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T12:45:15.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageCustomer\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageCustomer\\Delete.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageCustomer\\Delete.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageCustomer\\Delete.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T12:24:41.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageCustomer\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageCustomer\\Delete.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageCustomer\\Delete.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageCustomer\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T12:24:41.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageCustomer\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageCustomer\\Details.cshtml.cs",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageCustomer\\Details.cshtml.cs",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageCustomer\\Details.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-05T12:24:41.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageCustomer\\Details.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DoanhPage\\AdminManageCustomer\\Details.cshtml",
+              "ToolTip": "D:\\DoanhCoder\\Nguy\u1EC5n Duynh Nh\u1EADt Doanh_NET1712_A03\\Pages\\DoanhPage\\AdminManageCustomer\\Details.cshtml",
+              "RelativeToolTip": "Pages\\DoanhPage\\AdminManageCustomer\\Details.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-05T12:24:40.943Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:26:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:31:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:32:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:35:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:36:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:39:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:24:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:28:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:22:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+CREATE TABLE Accounts (
+    id int PRIMARY KEY IDENTITY(1,1) NOT NULL,
+    email nvarchar(50) NOT NULL,
+    password nvarchar(50) NOT NULL,
+    name nvarchar(100),
+    dateOfBirth date,
+    phone nvarchar(10),
+    address nvarchar(500)
+);
+
+CREATE TABLE Roles(
+	roleID int PRIMARY KEY IDENTITY(1,1) NOT NULL,
+	roleName nvarchar(100)
+);
+
+
+CREATE TABLE Role_Account(
+	accountId int FOREIGN KEY REFERENCES Accounts(ID) NOT NULL,
+	roleID int FOREIGN KEY REFERENCES Roles(roleID) NOT NULL
+);
+
+CREATE TABLE Products (
+    productID int PRIMARY KEY IDENTITY(1,1) NOT NULL,
+    productName nvarchar(500),
+    productPrice money,
+    productImg nvarchar(500),
+    productCategory nvarchar(200),
+    productDescription nvarchar(200)
+);
+
+CREATE TABLE Sizes (
+
+    productID int FOREIGN KEY REFERENCES Products(productID) NOT NULL,
+    productSize nvarchar(3),
+    productQuantity int
+);
+
+CREATE TABLE Carts (
+    cartID int PRIMARY KEY IDENTITY(1,1) NOT NULL,
+    userID int FOREIGN KEY REFERENCES Users(userID) NOT NULL,
+    productID int FOREIGN KEY REFERENCES Products(productID) NOT NULL,
+    sizeCart nvarchar(3),
+    quantity int
+);
+
+CREATE TABLE Imports (
+    importID int PRIMARY KEY IDENTITY(1,1) NOT NULL,
+    accountID int FOREIGN KEY REFERENCES Account(accountID) NOT NULL,
+    importDate date
+);
+
+CREATE TABLE ImportDetails (
+    importID int FOREIGN KEY REFERENCES Imports(importID) NOT NULL,
+    productID int FOREIGN KEY REFERENCES Products(productID) NOT NULL,
+    sizeImport nvarchar(3),
+    quantity int
+);
+
+CREATE TABLE Orders (
+    orderID int PRIMARY KEY IDENTITY(1,1) NOT NULL,
+    userID int FOREIGN KEY REFERENCES Users(userID) NOT NULL,
+    totalPrice money,
+    purchaseDate date,
+    orderStatus nvarchar(100)
+);
+
+CREATE TABLE OrderDetails (
+    orderID int FOREIGN KEY REFERENCES Orders(orderID) NOT NULL,
+    productID int FOREIGN KEY REFERENCES Products(productID) NOT NULL,
+    sizeOrder nvarchar(3),
+    quantity int,
+    totalProduct money
+);
+
+CREATE TABLE Payments(
+	paymentID int PRIMARY KEY IDENTITY(1,1) NOT NULL,
+	orderID int FOREIGN KEY REFERENCES Orders(orderID) NOT NULL,
+	paymentAmount money ,
+	paymentDate date,
+	paymentMethod nvarchar(50)
+);
+
+CREATE TABLE Comments (
+    id int IDENTITY(1,1) NOT NULL,
+    productID int NOT NULL,
+    userID int NOT NULL,
+    content nvarchar(max) NOT NULL,
+    createdDate datetime NOT NULL,
+    rating money,
+);

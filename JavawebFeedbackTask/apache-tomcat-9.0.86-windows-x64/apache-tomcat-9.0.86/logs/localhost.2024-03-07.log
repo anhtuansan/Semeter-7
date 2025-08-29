@@ -1,0 +1,42 @@
+07-Mar-2024 12:16:21.522 INFO [main] org.apache.catalina.core.ApplicationContext.log decentralization:Initializing filter
+07-Mar-2024 12:16:22.103 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+07-Mar-2024 12:16:22.103 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+07-Mar-2024 12:16:22.105 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@65a9ea3c')
+07-Mar-2024 12:16:55.768 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+07-Mar-2024 12:16:55.769 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+07-Mar-2024 12:21:43.549 INFO [main] org.apache.catalina.core.ApplicationContext.log decentralization:Initializing filter
+07-Mar-2024 12:21:44.066 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+07-Mar-2024 12:21:44.066 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+07-Mar-2024 12:21:44.068 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@45658133')
+07-Mar-2024 12:23:39.134 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+07-Mar-2024 12:23:39.134 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+07-Mar-2024 12:23:47.669 INFO [main] org.apache.catalina.core.ApplicationContext.log decentralization:Initializing filter
+07-Mar-2024 12:23:48.085 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+07-Mar-2024 12:23:48.085 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+07-Mar-2024 12:23:48.088 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@2db1b657')
+07-Mar-2024 12:25:23.922 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+07-Mar-2024 12:25:23.922 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+07-Mar-2024 12:27:05.307 INFO [main] org.apache.catalina.core.ApplicationContext.log decentralization:Initializing filter
+07-Mar-2024 12:27:05.747 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+07-Mar-2024 12:27:05.747 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+07-Mar-2024 12:27:05.749 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@76544c0a')
+07-Mar-2024 12:27:29.728 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+07-Mar-2024 12:27:29.729 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+07-Mar-2024 12:27:46.260 INFO [main] org.apache.catalina.core.ApplicationContext.log decentralization:Initializing filter
+07-Mar-2024 12:27:46.686 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+07-Mar-2024 12:27:46.686 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+07-Mar-2024 12:27:46.688 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@2db1b657')
+07-Mar-2024 12:28:08.059 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+07-Mar-2024 12:28:08.059 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+07-Mar-2024 12:30:36.845 INFO [main] org.apache.catalina.core.ApplicationContext.log decentralization:Initializing filter
+07-Mar-2024 12:30:37.297 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+07-Mar-2024 12:30:37.297 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+07-Mar-2024 12:30:37.299 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@428bdd72')
+07-Mar-2024 12:53:43.803 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+07-Mar-2024 12:53:43.803 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+07-Mar-2024 13:48:38.040 INFO [main] org.apache.catalina.core.ApplicationContext.log decentralization:Initializing filter
+07-Mar-2024 13:48:38.550 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+07-Mar-2024 13:48:38.550 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+07-Mar-2024 13:48:38.551 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@67536ae0')
+07-Mar-2024 13:49:46.600 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+07-Mar-2024 13:49:46.600 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()

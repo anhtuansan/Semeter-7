@@ -1,0 +1,167 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Nguyễn_Duynh_Nhật_Doanh_NET1712_A03
+build_property.RootNamespace = Nguyễn_Duynh_Nhật_Doanh_NET1712_A03
+build_property.ProjectDir = D:\DoanhCoder\Nguyễn Duynh Nhật Doanh_NET1712_A03\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\DoanhCoder\Nguyễn Duynh Nhật Doanh_NET1712_A03
+build_property._RazorSourceGeneratorDebug = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/AdminManageBooking/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEFkbWluTWFuYWdlQm9va2luZ1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/AdminManageBooking/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEFkbWluTWFuYWdlQm9va2luZ1xEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/AdminManageBooking/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEFkbWluTWFuYWdlQm9va2luZ1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/AdminManageBooking/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEFkbWluTWFuYWdlQm9va2luZ1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/AdminManageBooking/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEFkbWluTWFuYWdlQm9va2luZ1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/AdminManageCustomer/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEFkbWluTWFuYWdlQ3VzdG9tZXJcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/AdminManageCustomer/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEFkbWluTWFuYWdlQ3VzdG9tZXJcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/AdminManageCustomer/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEFkbWluTWFuYWdlQ3VzdG9tZXJcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/AdminManageCustomer/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEFkbWluTWFuYWdlQ3VzdG9tZXJcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/AdminManageCustomer/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEFkbWluTWFuYWdlQ3VzdG9tZXJcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/AdminManageRevenue/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEFkbWluTWFuYWdlUmV2ZW51ZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/AdminManageRoom/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEFkbWluTWFuYWdlUm9vbVxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/AdminManageRoom/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEFkbWluTWFuYWdlUm9vbVxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/AdminManageRoom/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEFkbWluTWFuYWdlUm9vbVxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/AdminManageRoom/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEFkbWluTWFuYWdlUm9vbVxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/AdminManageRoom/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEFkbWluTWFuYWdlUm9vbVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/AdminPage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEFkbWluUGFnZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/CustomerHistory/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEN1c3RvbWVySGlzdG9yeVxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/CustomerHistory/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEN1c3RvbWVySGlzdG9yeVxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/CustomerHistory/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEN1c3RvbWVySGlzdG9yeVxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/CustomerHistory/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEN1c3RvbWVySGlzdG9yeVxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/CustomerHistory/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEN1c3RvbWVySGlzdG9yeVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/CustomerOrder/Completed.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEN1c3RvbWVyT3JkZXJcQ29tcGxldGVkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/CustomerOrder/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEN1c3RvbWVyT3JkZXJcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/CustomerOrder/Order.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEN1c3RvbWVyT3JkZXJcT3JkZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/CustomerPage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEN1c3RvbWVyUGFnZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/CustomerRegister/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXEN1c3RvbWVyUmVnaXN0ZXJcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/DoanhPage/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9hbmhQYWdlXExvZ2luLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DoanhCoder/Nguyễn Duynh Nhật Doanh_NET1712_A03/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-ow4dmo1jvw

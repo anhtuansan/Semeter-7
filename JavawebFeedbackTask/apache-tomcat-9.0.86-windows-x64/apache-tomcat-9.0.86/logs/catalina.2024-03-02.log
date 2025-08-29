@@ -1,0 +1,269 @@
+02-Mar-2024 08:19:31.543 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.86
+02-Mar-2024 08:19:31.547 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Feb 14 2024 08:15:12 UTC
+02-Mar-2024 08:19:31.547 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.86.0
+02-Mar-2024 08:19:31.547 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 10
+02-Mar-2024 08:19:31.547 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+02-Mar-2024 08:19:31.547 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+02-Mar-2024 08:19:31.547 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-17
+02-Mar-2024 08:19:31.548 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.7+8-LTS-224
+02-Mar-2024 08:19:31.548 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+02-Mar-2024 08:19:31.548 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86
+02-Mar-2024 08:19:31.548 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86
+02-Mar-2024 08:19:31.558 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+02-Mar-2024 08:19:31.558 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+02-Mar-2024 08:19:31.558 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+02-Mar-2024 08:19:31.558 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+02-Mar-2024 08:19:31.559 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+02-Mar-2024 08:19:31.559 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\logging.properties
+02-Mar-2024 08:19:31.559 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+02-Mar-2024 08:19:31.559 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+02-Mar-2024 08:19:31.559 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+02-Mar-2024 08:19:31.559 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+02-Mar-2024 08:19:31.559 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86
+02-Mar-2024 08:19:31.560 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86
+02-Mar-2024 08:19:31.560 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\temp
+02-Mar-2024 08:19:31.563 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+02-Mar-2024 08:19:31.588 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+02-Mar-2024 08:19:31.589 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+02-Mar-2024 08:19:31.616 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+02-Mar-2024 08:19:31.911 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+02-Mar-2024 08:19:31.937 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [582] milliseconds
+02-Mar-2024 08:19:31.997 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+02-Mar-2024 08:19:31.997 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.86]
+02-Mar-2024 08:19:32.014 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\docs]
+02-Mar-2024 08:19:32.377 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\docs] has finished in [362] ms
+02-Mar-2024 08:19:32.377 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\examples]
+02-Mar-2024 08:19:32.851 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\examples] has finished in [474] ms
+02-Mar-2024 08:19:32.852 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\host-manager]
+02-Mar-2024 08:19:32.903 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\host-manager] has finished in [52] ms
+02-Mar-2024 08:19:32.904 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\manager]
+02-Mar-2024 08:19:32.945 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\manager] has finished in [41] ms
+02-Mar-2024 08:19:32.945 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\ROOT]
+02-Mar-2024 08:19:32.973 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\ROOT] has finished in [28] ms
+02-Mar-2024 08:19:32.979 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+02-Mar-2024 08:19:33.040 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1102] milliseconds
+02-Mar-2024 08:19:38.866 INFO [http-nio-8080-exec-9] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml]
+02-Mar-2024 08:19:38.867 WARNING [http-nio-8080-exec-9] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/SWP391_HappyJob_G1_] in deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml] has been ignored
+02-Mar-2024 08:19:40.829 SEVERE [http-nio-8080-exec-9] org.apache.catalina.startup.HostConfig.deployDescriptor Error deploying deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml]
+	java.lang.IllegalStateException: Error starting child
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:686)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:658)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:661)
+		at org.apache.catalina.startup.HostConfig.deployDescriptor(HostConfig.java:680)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:529)
+		at org.apache.catalina.startup.HostConfig.check(HostConfig.java:1658)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.tomcat.util.modeler.BaseModelMBean.invoke(BaseModelMBean.java:294)
+		at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.invoke(DefaultMBeanServerInterceptor.java:814)
+		at java.management/com.sun.jmx.mbeanserver.JmxMBeanServer.invoke(JmxMBeanServer.java:802)
+		at org.apache.catalina.manager.ManagerServlet.check(ManagerServlet.java:1497)
+		at org.apache.catalina.manager.ManagerServlet.deploy(ManagerServlet.java:970)
+		at org.apache.catalina.manager.ManagerServlet.doGet(ManagerServlet.java:333)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:529)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:209)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+		at org.apache.catalina.filters.HttpHeaderSecurityFilter.doFilter(HttpHeaderSecurityFilter.java:129)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:168)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:596)
+		at org.apache.catalina.valves.RequestFilterValve.process(RequestFilterValve.java:355)
+		at org.apache.catalina.valves.RemoteAddrValve.invoke(RemoteAddrValve.java:54)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:670)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:346)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:390)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:928)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1794)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:833)
+	Caused by: org.apache.catalina.LifecycleException: Failed to start component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/SWP391_HappyJob_G1_]]
+		at org.apache.catalina.util.LifecycleBase.handleSubClassException(LifecycleBase.java:419)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:186)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:683)
+		... 44 more
+	Caused by: java.lang.NoClassDefFoundError: com/google/gson/JsonElement
+		at java.base/java.lang.Class.getDeclaredFields0(Native Method)
+		at java.base/java.lang.Class.privateGetDeclaredFields(Class.java:3297)
+		at java.base/java.lang.Class.getDeclaredFields(Class.java:2371)
+		at org.apache.catalina.util.Introspection.getDeclaredFields(Introspection.java:104)
+		at org.apache.catalina.startup.WebAnnotationSet.loadFieldsAnnotation(WebAnnotationSet.java:197)
+		at org.apache.catalina.startup.WebAnnotationSet.loadApplicationServletAnnotations(WebAnnotationSet.java:136)
+		at org.apache.catalina.startup.WebAnnotationSet.loadApplicationAnnotations(WebAnnotationSet.java:68)
+		at org.apache.catalina.startup.ContextConfig.applicationAnnotationsConfig(ContextConfig.java:319)
+		at org.apache.catalina.startup.ContextConfig.configureStart(ContextConfig.java:964)
+		at org.apache.catalina.startup.ContextConfig.lifecycleEvent(ContextConfig.java:290)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:114)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4820)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+		... 45 more
+	Caused by: java.lang.ClassNotFoundException: com.google.gson.JsonElement
+		at org.apache.catalina.loader.WebappClassLoaderBase.loadClass(WebappClassLoaderBase.java:1329)
+		at org.apache.catalina.loader.WebappClassLoaderBase.loadClass(WebappClassLoaderBase.java:1141)
+		... 58 more
+02-Mar-2024 08:19:40.916 INFO [http-nio-8080-exec-9] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml] has finished in [2,049] ms
+02-Mar-2024 08:25:53.046 INFO [http-nio-8080-exec-9] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/SWP391_HappyJob_G1_]
+02-Mar-2024 08:25:53.061 INFO [http-nio-8080-exec-2] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml]
+02-Mar-2024 08:25:53.062 WARNING [http-nio-8080-exec-2] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/SWP391_HappyJob_G1_] in deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml] has been ignored
+02-Mar-2024 08:25:53.344 INFO [http-nio-8080-exec-2] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+02-Mar-2024 08:25:53.348 SEVERE [http-nio-8080-exec-2] org.apache.catalina.core.StandardContext.startInternal One or more Filters failed to start. Full details will be found in the appropriate container log file
+02-Mar-2024 08:25:53.348 SEVERE [http-nio-8080-exec-2] org.apache.catalina.core.StandardContext.startInternal Context [/SWP391_HappyJob_G1_] startup failed due to previous errors
+02-Mar-2024 08:25:53.354 INFO [http-nio-8080-exec-2] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml] has finished in [293] ms
+02-Mar-2024 08:26:12.601 INFO [http-nio-8080-exec-4] org.apache.catalina.util.LifecycleBase.stop The stop() method was called on component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/SWP391_HappyJob_G1_]] after stop() had already been called. The second call will be ignored.
+02-Mar-2024 08:26:13.103 INFO [http-nio-8080-exec-4] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/SWP391_HappyJob_G1_]
+02-Mar-2024 08:26:13.142 INFO [http-nio-8080-exec-1] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml]
+02-Mar-2024 08:26:13.143 WARNING [http-nio-8080-exec-1] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/SWP391_HappyJob_G1_] in deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml] has been ignored
+02-Mar-2024 08:26:13.277 SEVERE [http-nio-8080-exec-1] org.apache.catalina.core.StandardContext.startInternal One or more Filters failed to start. Full details will be found in the appropriate container log file
+02-Mar-2024 08:26:13.277 SEVERE [http-nio-8080-exec-1] org.apache.catalina.core.StandardContext.startInternal Context [/SWP391_HappyJob_G1_] startup failed due to previous errors
+02-Mar-2024 08:26:13.282 INFO [http-nio-8080-exec-1] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml] has finished in [140] ms
+02-Mar-2024 08:29:56.662 INFO [http-nio-8080-exec-12] org.apache.catalina.util.LifecycleBase.stop The stop() method was called on component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/SWP391_HappyJob_G1_]] after stop() had already been called. The second call will be ignored.
+02-Mar-2024 08:29:57.164 INFO [http-nio-8080-exec-12] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/SWP391_HappyJob_G1_]
+02-Mar-2024 08:29:57.195 INFO [http-nio-8080-exec-6] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml]
+02-Mar-2024 08:29:57.197 WARNING [http-nio-8080-exec-6] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/SWP391_HappyJob_G1_] in deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml] has been ignored
+02-Mar-2024 08:29:57.327 SEVERE [http-nio-8080-exec-6] org.apache.catalina.core.StandardContext.startInternal One or more Filters failed to start. Full details will be found in the appropriate container log file
+02-Mar-2024 08:29:57.327 SEVERE [http-nio-8080-exec-6] org.apache.catalina.core.StandardContext.startInternal Context [/SWP391_HappyJob_G1_] startup failed due to previous errors
+02-Mar-2024 08:29:57.330 INFO [http-nio-8080-exec-6] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml] has finished in [134] ms
+02-Mar-2024 08:30:22.142 INFO [http-nio-8080-exec-4] org.apache.catalina.util.LifecycleBase.stop The stop() method was called on component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/SWP391_HappyJob_G1_]] after stop() had already been called. The second call will be ignored.
+02-Mar-2024 08:30:22.645 INFO [http-nio-8080-exec-4] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/SWP391_HappyJob_G1_]
+02-Mar-2024 08:30:22.663 INFO [http-nio-8080-exec-1] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml]
+02-Mar-2024 08:30:22.664 WARNING [http-nio-8080-exec-1] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/SWP391_HappyJob_G1_] in deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml] has been ignored
+02-Mar-2024 08:30:22.790 SEVERE [http-nio-8080-exec-1] org.apache.catalina.core.StandardContext.startInternal One or more Filters failed to start. Full details will be found in the appropriate container log file
+02-Mar-2024 08:30:22.790 SEVERE [http-nio-8080-exec-1] org.apache.catalina.core.StandardContext.startInternal Context [/SWP391_HappyJob_G1_] startup failed due to previous errors
+02-Mar-2024 08:30:22.794 INFO [http-nio-8080-exec-1] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml] has finished in [130] ms
+02-Mar-2024 08:42:24.104 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.reload Reloading context [/SWP391_HappyJob_G1_]
+02-Mar-2024 08:42:24.139 SEVERE [Catalina-utility-1] org.apache.catalina.core.StandardContext.startInternal One or more Filters failed to start. Full details will be found in the appropriate container log file
+02-Mar-2024 08:42:24.139 SEVERE [Catalina-utility-1] org.apache.catalina.core.StandardContext.startInternal Context [/SWP391_HappyJob_G1_] startup failed due to previous errors
+02-Mar-2024 08:43:08.351 INFO [http-nio-8080-exec-21] org.apache.catalina.util.LifecycleBase.stop The stop() method was called on component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/SWP391_HappyJob_G1_]] after stop() had already been called. The second call will be ignored.
+02-Mar-2024 08:43:08.853 INFO [http-nio-8080-exec-21] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/SWP391_HappyJob_G1_]
+02-Mar-2024 08:43:08.863 INFO [http-nio-8080-exec-22] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml]
+02-Mar-2024 08:43:08.864 WARNING [http-nio-8080-exec-22] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/SWP391_HappyJob_G1_] in deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml] has been ignored
+02-Mar-2024 08:43:08.987 SEVERE [http-nio-8080-exec-22] org.apache.catalina.core.StandardContext.startInternal One or more Filters failed to start. Full details will be found in the appropriate container log file
+02-Mar-2024 08:43:08.988 SEVERE [http-nio-8080-exec-22] org.apache.catalina.core.StandardContext.startInternal Context [/SWP391_HappyJob_G1_] startup failed due to previous errors
+02-Mar-2024 08:43:08.991 INFO [http-nio-8080-exec-22] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml] has finished in [128] ms
+02-Mar-2024 08:44:30.534 INFO [http-nio-8080-exec-28] org.apache.catalina.util.LifecycleBase.stop The stop() method was called on component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/SWP391_HappyJob_G1_]] after stop() had already been called. The second call will be ignored.
+02-Mar-2024 08:44:31.036 INFO [http-nio-8080-exec-28] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/SWP391_HappyJob_G1_]
+02-Mar-2024 08:44:31.064 INFO [http-nio-8080-exec-33] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml]
+02-Mar-2024 08:44:31.066 WARNING [http-nio-8080-exec-33] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/SWP391_HappyJob_G1_] in deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml] has been ignored
+02-Mar-2024 08:44:31.188 SEVERE [http-nio-8080-exec-33] org.apache.catalina.core.StandardContext.startInternal One or more Filters failed to start. Full details will be found in the appropriate container log file
+02-Mar-2024 08:44:31.188 SEVERE [http-nio-8080-exec-33] org.apache.catalina.core.StandardContext.startInternal Context [/SWP391_HappyJob_G1_] startup failed due to previous errors
+02-Mar-2024 08:44:31.191 INFO [http-nio-8080-exec-33] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml] has finished in [127] ms
+02-Mar-2024 11:30:03.429 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.86
+02-Mar-2024 11:30:03.431 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Feb 14 2024 08:15:12 UTC
+02-Mar-2024 11:30:03.431 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.86.0
+02-Mar-2024 11:30:03.431 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 10
+02-Mar-2024 11:30:03.431 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+02-Mar-2024 11:30:03.431 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+02-Mar-2024 11:30:03.432 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk1.8.0_202\jre
+02-Mar-2024 11:30:03.432 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           1.8.0_202-b08
+02-Mar-2024 11:30:03.432 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+02-Mar-2024 11:30:03.432 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86
+02-Mar-2024 11:30:03.432 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86
+02-Mar-2024 11:30:03.433 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\logging.properties
+02-Mar-2024 11:30:03.433 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+02-Mar-2024 11:30:03.433 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dhttp.nonProxyHosts=localhost|127.0.0.1|DESKTOP-MC
+02-Mar-2024 11:30:03.433 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+02-Mar-2024 11:30:03.433 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+02-Mar-2024 11:30:03.433 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+02-Mar-2024 11:30:03.433 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86
+02-Mar-2024 11:30:03.433 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86
+02-Mar-2024 11:30:03.433 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\temp
+02-Mar-2024 11:30:03.443 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+02-Mar-2024 11:30:03.443 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+02-Mar-2024 11:30:03.443 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+02-Mar-2024 11:30:03.483 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+02-Mar-2024 11:30:03.781 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+02-Mar-2024 11:30:03.805 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [549] milliseconds
+02-Mar-2024 11:30:03.837 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+02-Mar-2024 11:30:03.838 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.86]
+02-Mar-2024 11:30:03.850 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml]
+02-Mar-2024 11:30:03.865 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/SWP391_HappyJob_G1_] in deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml] has been ignored
+02-Mar-2024 11:30:04.969 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+02-Mar-2024 11:30:05.152 WARNING [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [132] milliseconds.
+02-Mar-2024 11:30:05.170 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml] has finished in [1,320] ms
+02-Mar-2024 11:30:05.170 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\docs]
+02-Mar-2024 11:30:05.196 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\docs] has finished in [26] ms
+02-Mar-2024 11:30:05.196 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\examples]
+02-Mar-2024 11:30:05.519 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\examples] has finished in [323] ms
+02-Mar-2024 11:30:05.519 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\host-manager]
+02-Mar-2024 11:30:05.550 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\host-manager] has finished in [31] ms
+02-Mar-2024 11:30:05.550 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\manager]
+02-Mar-2024 11:30:05.575 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\manager] has finished in [25] ms
+02-Mar-2024 11:30:05.575 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\ROOT]
+02-Mar-2024 11:30:05.601 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\ROOT] has finished in [25] ms
+02-Mar-2024 11:30:05.604 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+02-Mar-2024 11:30:05.620 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1815] milliseconds
+02-Mar-2024 11:30:50.729 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+02-Mar-2024 11:30:50.730 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+02-Mar-2024 11:30:50.846 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+02-Mar-2024 11:30:50.862 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+02-Mar-2024 11:30:50.869 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+02-Mar-2024 11:30:53.939 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.86
+02-Mar-2024 11:30:53.941 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Feb 14 2024 08:15:12 UTC
+02-Mar-2024 11:30:53.941 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.86.0
+02-Mar-2024 11:30:53.941 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 10
+02-Mar-2024 11:30:53.941 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+02-Mar-2024 11:30:53.941 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+02-Mar-2024 11:30:53.941 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk1.8.0_202\jre
+02-Mar-2024 11:30:53.941 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           1.8.0_202-b08
+02-Mar-2024 11:30:53.941 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+02-Mar-2024 11:30:53.941 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86
+02-Mar-2024 11:30:53.942 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86
+02-Mar-2024 11:30:53.943 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\logging.properties
+02-Mar-2024 11:30:53.943 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+02-Mar-2024 11:30:53.943 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dhttp.nonProxyHosts=localhost|127.0.0.1|DESKTOP-MC
+02-Mar-2024 11:30:53.943 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+02-Mar-2024 11:30:53.943 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+02-Mar-2024 11:30:53.943 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+02-Mar-2024 11:30:53.943 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86
+02-Mar-2024 11:30:53.943 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86
+02-Mar-2024 11:30:53.943 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\temp
+02-Mar-2024 11:30:53.950 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+02-Mar-2024 11:30:53.950 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+02-Mar-2024 11:30:53.950 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+02-Mar-2024 11:30:53.955 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+02-Mar-2024 11:30:54.243 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+02-Mar-2024 11:30:54.259 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [488] milliseconds
+02-Mar-2024 11:30:54.285 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+02-Mar-2024 11:30:54.285 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.86]
+02-Mar-2024 11:30:54.295 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml]
+02-Mar-2024 11:30:54.315 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/SWP391_HappyJob_G1_] in deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml] has been ignored
+02-Mar-2024 11:30:55.292 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+02-Mar-2024 11:30:55.467 WARNING [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [129] milliseconds.
+02-Mar-2024 11:30:55.481 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml] has finished in [1,186] ms
+02-Mar-2024 11:30:55.481 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\docs]
+02-Mar-2024 11:30:55.508 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\docs] has finished in [27] ms
+02-Mar-2024 11:30:55.509 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\examples]
+02-Mar-2024 11:30:55.768 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\examples] has finished in [259] ms
+02-Mar-2024 11:30:55.768 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\host-manager]
+02-Mar-2024 11:30:55.793 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\host-manager] has finished in [25] ms
+02-Mar-2024 11:30:55.794 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\manager]
+02-Mar-2024 11:30:55.821 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\manager] has finished in [27] ms
+02-Mar-2024 11:30:55.821 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\ROOT]
+02-Mar-2024 11:30:55.843 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\webapps\ROOT] has finished in [22] ms
+02-Mar-2024 11:30:55.847 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+02-Mar-2024 11:30:55.863 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1602] milliseconds
+02-Mar-2024 11:32:32.181 INFO [http-nio-8080-exec-9] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/SWP391_HappyJob_G1_]
+02-Mar-2024 11:32:32.198 INFO [http-nio-8080-exec-2] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml]
+02-Mar-2024 11:32:32.199 WARNING [http-nio-8080-exec-2] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/SWP391_HappyJob_G1_] in deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml] has been ignored
+02-Mar-2024 11:32:32.918 INFO [http-nio-8080-exec-2] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+02-Mar-2024 11:32:32.932 INFO [http-nio-8080-exec-2] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\Admin\Desktop\JavawebFeedbackTask\apache-tomcat-9.0.86-windows-x64\apache-tomcat-9.0.86\conf\Catalina\localhost\SWP391_HappyJob_G1_.xml] has finished in [734] ms
+02-Mar-2024 11:32:32.936 INFO [http-nio-8080-exec-7] org.apache.catalina.util.LifecycleBase.start The start() method was called on component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/SWP391_HappyJob_G1_]] after start() had already been called. The second call will be ignored.
+02-Mar-2024 13:32:10.090 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+02-Mar-2024 13:32:10.091 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+02-Mar-2024 13:32:10.213 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+02-Mar-2024 13:32:10.239 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+02-Mar-2024 13:32:10.249 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]

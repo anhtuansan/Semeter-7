@@ -1,0 +1,22 @@
+﻿@page
+@model Nguyễn_Duynh_Nhật_Doanh_NET1712_A03.Pages.DoanhPage.AdminManageRevenue.IndexModel
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Manager Revenue</h1>
+<form method="post" asp-page="Index">
+    <label for="startdate">Start date:</label><br>
+    <input type="datetime-local" asp-for="@Model.StartDate" class="form-control form-control-lg bg-light fs-6" placeholder="SearchString" id="startdate" name="startdate">
+
+    <label for="enddate">End date:</label><br>
+    <input type="datetime-local" asp-for="@Model.EndDate" class="form-control form-control-lg bg-light fs-6" placeholder="SearchString" id="enddate" name="enddate">
+
+    <button type="submit" value="Search" class="btn btn-lg btn-primary w-100 fs-6">Search</button>
+</form>
+
+
+
+<h3>Revenue: @Model.Revenue</h3>
+<h3>Total room rented: @Model.TotalRoom</h3>

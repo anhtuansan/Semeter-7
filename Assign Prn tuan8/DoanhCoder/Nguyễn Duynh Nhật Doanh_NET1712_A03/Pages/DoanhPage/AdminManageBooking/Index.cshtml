@@ -1,0 +1,117 @@
+﻿@page
+@model Nguyễn_Duynh_Nhật_Doanh_NET1712_A03.Pages.DoanhPage.AdminManageBooking.IndexModel
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-page="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+
+               @*  public int BookingReservationID { get; set; }
+                public int RoomID { get; set; }
+                public string RoomNumber { get; set; }
+                public decimal? ActualPrice { get; set; }
+
+
+                public DateOnly StartDate { get; set; }
+                public DateOnly EndDate { get; set;}
+                public DateOnly? BookingDate { get; set;}
+
+
+                public int CustomerID { get; set; }
+                public string CustomerFullName { get; set; }
+                public string Telephone {  get; set; } *@
+                @Html.DisplayNameFor(model => model.BookingDTOList[0].BookingReservationID)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.BookingDTOList[0].BookingDate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.BookingDTOList[0].RoomNumber)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.BookingDTOList[0].ActualPrice)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.BookingDTOList[0].StartDate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.BookingDTOList[0].EndDate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.BookingDTOList[0].CustomerFullName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.BookingDTOList[0].Telephone)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.BookingDTOList) {
+        <tr>
+               @*  @Html.DisplayNameFor(model => model.BookingDTOList[0].BookingReservationID)
+                </th>
+                <th>
+                @Html.DisplayNameFor(model => model.BookingDTOList[0].BookingDate)
+                </th>
+                <th>
+                @Html.DisplayNameFor(model => model.BookingDTOList[0].RoomNumber)
+                </th>
+                <th>
+                @Html.DisplayNameFor(model => model.BookingDTOList[0].ActualPrice)
+                </th>
+                <th>
+                @Html.DisplayNameFor(model => model.BookingDTOList[0].StartDate)
+                </th>
+                <th>
+                @Html.DisplayNameFor(model => model.BookingDTOList[0].EndDate)
+                </th>
+                <th>
+                @Html.DisplayNameFor(model => model.BookingDTOList[0].CustomerFullName)
+                </th>
+                <th>
+                @Html.DisplayNameFor(model => model.BookingDTOList[0].Telephone)
+                </th> *@
+            <td>
+                @Html.DisplayFor(modelItem => item.BookingReservationID)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.BookingDate)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.RoomNumber)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ActualPrice)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.StartDate)
+            </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.EndDate)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.CustomerFullName)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Telephone)
+                </td>
+               
+            <td>
+                @Html.ActionLink("Edit", "Edit", new { /* id=item.PrimaryKey */ }) |
+                @Html.ActionLink("Details", "Details", new { /* id=item.PrimaryKey */ }) |
+                @Html.ActionLink("Delete", "Delete", new { /* id=item.PrimaryKey */ })
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
